@@ -1,0 +1,13 @@
+# Saídas geradas pelo robô
+saida/*.xlsx
+saida/*.log
+!saida/.gitkeep
+
+# Temporários do Excel
+~$*.xlsx
+
+# Python (script gerador)
+__pycache__/
+*.py[cod]
+.venv/
+venv/
